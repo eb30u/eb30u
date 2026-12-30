@@ -1,12 +1,12 @@
-"""Builds assets/activity.svg from real GitHub data."""
+"""Builds responsive activity charts from real GitHub data."""
 import json, os, urllib.request
 from html import escape
 
 QUERY = """query($u:String!){user(login:$u){
  contributionsCollection{totalCommitContributions totalPullRequestContributions
-  contributionCalendar{totalContributions weeks{contributionDays{contributionCount}}}}
- repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){totalCount nodes{stargazerCount
-  languages(first:20){edges{size node{name}}}}}}}"""
+  contributionCalendar{totalContributions}}
+ repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){totalCount nodes{
+  languages(first:100,orderBy:{field:SIZE,direction:DESC}){totalSize edges{size node{name}}}}}}}"""
 
 def fetch():
     req = urllib.request.Request("https://api.github.com/graphql",
@@ -18,44 +18,62 @@ def fetch():
         raise SystemExit(out["errors"])
     return out["data"]["user"]
 
-def text(x, y, s, size, fill="#fff", extra=""):
-    return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" {extra}>{escape(str(s))}</text>'
+def render(user, mobile=False):
+    c = user["contributionsCollection"]
+    repos = user["repositories"]
+    stats = [("Contributions", c["contributionCalendar"]["totalContributions"]),
+             ("Commits", c["totalCommitContributions"]),
+             ("Pull requests", c["totalPullRequestContributions"]),
+             ("Repositories", repos["totalCount"])]
+    sizes = {}
+    total = 0
+    for repo in repos["nodes"]:
+        languages = repo["languages"]
+        total += languages["totalSize"]
+        for edge in languages["edges"]:
+            name = edge["node"]["name"]
+            sizes[name] = sizes.get(name, 0) + edge["size"]
+    top = sorted(sizes.items(), key=lambda item: -item[1])[:12]
+    cols = 2 if mobile else 4
+    width = cols * 292
+    rows = (len(top) + cols - 1) // cols
+    height = (108 if mobile else 97) + rows * 43
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+           f'viewBox="0 0 {width} {height}" font-family="Segoe UI,Arial,sans-serif" fill="#fff">',
+           '<style>@media(prefers-reduced-motion:no-preference){.arc{animation:fill 1s ease-out backwards}'
+           '@keyframes fill{from{stroke-dasharray:0 100}}}</style>',
+           f'<rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="13" fill="#080808" stroke="#303030"/>']
 
-def render(u, mobile=False):
-    c, repos = u["contributionsCollection"], u["repositories"]
-    stats = [("Contributions · past year", c["contributionCalendar"]["totalContributions"]),
-             ("Commits · past year", c["totalCommitContributions"]),
-             ("Pull requests · past year", c["totalPullRequestContributions"]),
-             ("Public repositories", repos["totalCount"]),
-             ("Stars earned", sum(r["stargazerCount"] for r in repos["nodes"]))]
-    b = ""
+    def text(x, y, label, size, color="#fff", attrs=""):
+        svg.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" {attrs}>{escape(str(label))}</text>')
+
     for i, (label, value) in enumerate(stats):
-        y = 52 + i * 42
-        b += text(40, y, label, 21, "#c5caed") + text(520, y, f"{value:,}", 26, "#81e5db", extra='text-anchor="end" font-weight="700"')
-    summary, b = b, ''
-    langs = {}
-    for r in repos["nodes"]:
-        for e in r["languages"]["edges"]:
-            langs[e["node"]["name"]] = langs.get(e["node"]["name"], 0) + e["size"]
-    total = sum(langs.values()) or 1
-    colors = ["#81e5db", "#b2abff", "#ffc184", "#f29dc7", "#88bdfb"]
-    for i, (name, size) in enumerate(sorted(langs.items(), key=lambda x: -x[1])[:5]):
-        y, pct = 52 + i * 42, size / total
-        b += text(620, y, name, 21) + text(1160, y, f"{pct:.1%}", 20, "#c5caed", 'text-anchor="end"')
-        b += f'<rect x="780" y="{y-13}" width="290" height="8" rx="4" fill="#292e53"/>'
-        b += f'<rect x="780" y="{y-13}" width="{290*pct:.1f}" height="8" rx="4" fill="{colors[i]}"/>'
-    if mobile:
-        width, height = 620, 520
-        body = (f'<g transform="translate(30 0)">{summary}</g>'
-                '<path d="M35 260H585" stroke="#393966"/>'
-                f'<g transform="translate(-580 260)">{b}</g>')
-    else:
-        width, height = 1200, 260
-        body = summary + '<path d="M570 30V230" stroke="#393966"/>' + b
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
-            f'viewBox="0 0 {width} {height}" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">'
-            f'<rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="16" '
-            f'fill="#10152f" stroke="#393966"/>{body}</svg>')
+        x = (i + .5) * width / 4
+        if not mobile:
+            text(x-40, 37, f"{value:,}", 27, attrs='text-anchor="end" font-weight="600"')
+            text(x-30, 36, label, 20, "#ccc")
+            continue
+        text(x, 32, f"{value:,}", 29, attrs='text-anchor="middle" font-weight="600"')
+        text(x, 55, label, 17, "#bcbcbc", 'text-anchor="middle"')
+    divider = 65 if mobile else 54
+    svg.append(f'<path d="M0 {divider}H{width}" stroke="#333"/>')
+    text(22, divider+24, "LANGUAGES", 15, "#ddd", 'letter-spacing="2" font-weight="600"')
+    text(width-22, divider+24, "BY CODE SIZE", 14, "#aaa", 'letter-spacing="2" text-anchor="end"')
+    for i, (name, count) in enumerate(top):
+        col, row = divmod(i, rows)
+        x, y = col * 292, divider + 54 + 43 * row
+        pct = 100 * count / max(1, total)
+        if row:
+            svg.append(f'<path d="M{x+20} {y-21}h252" stroke="#262626"/>')
+        svg.append(f'<g transform="translate({x+34} {y}) rotate(-90)" fill="none" stroke-width="3.8">'
+                   '<circle r="12" stroke="#393939"/>'
+                   f'<circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="{pct:.5f} 100" '
+                   f'style="animation-delay:{i*45}ms"/></g>')
+        text(x+60, y+6, name, min(20, 235/len(name)))
+        text(x+270, y+6, f"{pct:.2f}%" if pct >= .01 else "<0.01%", 17, "#ccc",
+             'font-family="Consolas,monospace" text-anchor="end"')
+    return "\n".join(svg + ["</svg>"])
+
 
 if __name__ == "__main__":
     user = fetch()
