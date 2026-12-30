@@ -1,94 +1,154 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="312" viewBox="0 0 1100 312" fill="white" font-family="Helvetica Neue,Arial,sans-serif">
-<style>text{font-kerning:normal}.mono{font-family:Consolas,monospace}@media(prefers-reduced-motion:no-preference){#orbit{animation:turn 32s linear infinite;transform-origin:828px 156px}
+<style>text{font-kerning:normal}.mono{font-family:Consolas,monospace}@media(prefers-reduced-motion:no-preference){#orbit,.heart,.halo{transform-origin:828px 156px;animation:turn 48s linear infinite}
+.heart{animation-duration:64s;animation-direction:reverse}
+.halo{animation-duration:108s;animation-direction:reverse}
+#loop{animation:roll 40s linear infinite}
+@keyframes roll{to{transform:rotate(180deg)}}
 @keyframes turn{to{transform:rotate(360deg)}}
 #mark path{stroke-dasharray:1;animation:write 1.2s ease-in-out backwards}
 @keyframes write{from{stroke-dashoffset:1}}}</style>
 <rect width="1100" height="312" rx="12" fill="#000"/>
-<g id="orbit" fill="none" stroke="white" stroke-width="1.35">
-<ellipse cx="962.0" cy="156.0" rx="84" ry="39" transform="rotate(20.00 962.0 156.0)"/>
-<ellipse cx="961.6" cy="166.0" rx="84" ry="39" transform="rotate(26.43 961.6 166.0)"/>
-<ellipse cx="960.5" cy="176.0" rx="84" ry="39" transform="rotate(32.86 960.5 176.0)"/>
-<ellipse cx="958.6" cy="185.8" rx="84" ry="39" transform="rotate(39.29 958.6 185.8)"/>
-<ellipse cx="956.0" cy="195.5" rx="84" ry="39" transform="rotate(45.71 956.0 195.5)"/>
-<ellipse cx="952.7" cy="205.0" rx="84" ry="39" transform="rotate(52.14 952.7 205.0)"/>
-<ellipse cx="948.7" cy="214.1" rx="84" ry="39" transform="rotate(58.57 948.7 214.1)"/>
-<ellipse cx="944.0" cy="223.0" rx="84" ry="39" transform="rotate(65.00 944.0 223.0)"/>
-<ellipse cx="938.7" cy="231.5" rx="84" ry="39" transform="rotate(71.43 938.7 231.5)"/>
-<ellipse cx="932.8" cy="239.5" rx="84" ry="39" transform="rotate(77.86 932.8 239.5)"/>
-<ellipse cx="926.2" cy="247.1" rx="84" ry="39" transform="rotate(84.29 926.2 247.1)"/>
-<ellipse cx="919.1" cy="254.2" rx="84" ry="39" transform="rotate(90.71 919.1 254.2)"/>
-<ellipse cx="911.5" cy="260.8" rx="84" ry="39" transform="rotate(97.14 911.5 260.8)"/>
-<ellipse cx="903.5" cy="266.7" rx="84" ry="39" transform="rotate(103.57 903.5 266.7)"/>
-<ellipse cx="895.0" cy="272.0" rx="84" ry="39" transform="rotate(110.00 895.0 272.0)"/>
-<ellipse cx="886.1" cy="276.7" rx="84" ry="39" transform="rotate(116.43 886.1 276.7)"/>
-<ellipse cx="877.0" cy="280.7" rx="84" ry="39" transform="rotate(122.86 877.0 280.7)"/>
-<ellipse cx="867.5" cy="284.0" rx="84" ry="39" transform="rotate(129.29 867.5 284.0)"/>
-<ellipse cx="857.8" cy="286.6" rx="84" ry="39" transform="rotate(135.71 857.8 286.6)"/>
-<ellipse cx="848.0" cy="288.5" rx="84" ry="39" transform="rotate(142.14 848.0 288.5)"/>
-<ellipse cx="838.0" cy="289.6" rx="84" ry="39" transform="rotate(148.57 838.0 289.6)"/>
-<ellipse cx="828.0" cy="290.0" rx="84" ry="39" transform="rotate(155.00 828.0 290.0)"/>
-<ellipse cx="818.0" cy="289.6" rx="84" ry="39" transform="rotate(161.43 818.0 289.6)"/>
-<ellipse cx="808.0" cy="288.5" rx="84" ry="39" transform="rotate(167.86 808.0 288.5)"/>
-<ellipse cx="798.2" cy="286.6" rx="84" ry="39" transform="rotate(174.29 798.2 286.6)"/>
-<ellipse cx="788.5" cy="284.0" rx="84" ry="39" transform="rotate(180.71 788.5 284.0)"/>
-<ellipse cx="779.0" cy="280.7" rx="84" ry="39" transform="rotate(187.14 779.0 280.7)"/>
-<ellipse cx="769.9" cy="276.7" rx="84" ry="39" transform="rotate(193.57 769.9 276.7)"/>
-<ellipse cx="761.0" cy="272.0" rx="84" ry="39" transform="rotate(200.00 761.0 272.0)"/>
-<ellipse cx="752.5" cy="266.7" rx="84" ry="39" transform="rotate(206.43 752.5 266.7)"/>
-<ellipse cx="744.5" cy="260.8" rx="84" ry="39" transform="rotate(212.86 744.5 260.8)"/>
-<ellipse cx="736.9" cy="254.2" rx="84" ry="39" transform="rotate(219.29 736.9 254.2)"/>
-<ellipse cx="729.8" cy="247.1" rx="84" ry="39" transform="rotate(225.71 729.8 247.1)"/>
-<ellipse cx="723.2" cy="239.5" rx="84" ry="39" transform="rotate(232.14 723.2 239.5)"/>
-<ellipse cx="717.3" cy="231.5" rx="84" ry="39" transform="rotate(238.57 717.3 231.5)"/>
-<ellipse cx="712.0" cy="223.0" rx="84" ry="39" transform="rotate(245.00 712.0 223.0)"/>
-<ellipse cx="707.3" cy="214.1" rx="84" ry="39" transform="rotate(251.43 707.3 214.1)"/>
-<ellipse cx="703.3" cy="205.0" rx="84" ry="39" transform="rotate(257.86 703.3 205.0)"/>
-<ellipse cx="700.0" cy="195.5" rx="84" ry="39" transform="rotate(264.29 700.0 195.5)"/>
-<ellipse cx="697.4" cy="185.8" rx="84" ry="39" transform="rotate(270.71 697.4 185.8)"/>
-<ellipse cx="695.5" cy="176.0" rx="84" ry="39" transform="rotate(277.14 695.5 176.0)"/>
-<ellipse cx="694.4" cy="166.0" rx="84" ry="39" transform="rotate(283.57 694.4 166.0)"/>
-<ellipse cx="694.0" cy="156.0" rx="84" ry="39" transform="rotate(290.00 694.0 156.0)"/>
-<ellipse cx="694.4" cy="146.0" rx="84" ry="39" transform="rotate(296.43 694.4 146.0)"/>
-<ellipse cx="695.5" cy="136.0" rx="84" ry="39" transform="rotate(302.86 695.5 136.0)"/>
-<ellipse cx="697.4" cy="126.2" rx="84" ry="39" transform="rotate(309.29 697.4 126.2)"/>
-<ellipse cx="700.0" cy="116.5" rx="84" ry="39" transform="rotate(315.71 700.0 116.5)"/>
-<ellipse cx="703.3" cy="107.0" rx="84" ry="39" transform="rotate(322.14 703.3 107.0)"/>
-<ellipse cx="707.3" cy="97.9" rx="84" ry="39" transform="rotate(328.57 707.3 97.9)"/>
-<ellipse cx="712.0" cy="89.0" rx="84" ry="39" transform="rotate(335.00 712.0 89.0)"/>
-<ellipse cx="717.3" cy="80.5" rx="84" ry="39" transform="rotate(341.43 717.3 80.5)"/>
-<ellipse cx="723.2" cy="72.5" rx="84" ry="39" transform="rotate(347.86 723.2 72.5)"/>
-<ellipse cx="729.8" cy="64.9" rx="84" ry="39" transform="rotate(354.29 729.8 64.9)"/>
-<ellipse cx="736.9" cy="57.8" rx="84" ry="39" transform="rotate(360.71 736.9 57.8)"/>
-<ellipse cx="744.5" cy="51.2" rx="84" ry="39" transform="rotate(367.14 744.5 51.2)"/>
-<ellipse cx="752.5" cy="45.3" rx="84" ry="39" transform="rotate(373.57 752.5 45.3)"/>
-<ellipse cx="761.0" cy="40.0" rx="84" ry="39" transform="rotate(380.00 761.0 40.0)"/>
-<ellipse cx="769.9" cy="35.3" rx="84" ry="39" transform="rotate(386.43 769.9 35.3)"/>
-<ellipse cx="779.0" cy="31.3" rx="84" ry="39" transform="rotate(392.86 779.0 31.3)"/>
-<ellipse cx="788.5" cy="28.0" rx="84" ry="39" transform="rotate(399.29 788.5 28.0)"/>
-<ellipse cx="798.2" cy="25.4" rx="84" ry="39" transform="rotate(405.71 798.2 25.4)"/>
-<ellipse cx="808.0" cy="23.5" rx="84" ry="39" transform="rotate(412.14 808.0 23.5)"/>
-<ellipse cx="818.0" cy="22.4" rx="84" ry="39" transform="rotate(418.57 818.0 22.4)"/>
-<ellipse cx="828.0" cy="22.0" rx="84" ry="39" transform="rotate(425.00 828.0 22.0)"/>
-<ellipse cx="838.0" cy="22.4" rx="84" ry="39" transform="rotate(431.43 838.0 22.4)"/>
-<ellipse cx="848.0" cy="23.5" rx="84" ry="39" transform="rotate(437.86 848.0 23.5)"/>
-<ellipse cx="857.8" cy="25.4" rx="84" ry="39" transform="rotate(444.29 857.8 25.4)"/>
-<ellipse cx="867.5" cy="28.0" rx="84" ry="39" transform="rotate(450.71 867.5 28.0)"/>
-<ellipse cx="877.0" cy="31.3" rx="84" ry="39" transform="rotate(457.14 877.0 31.3)"/>
-<ellipse cx="886.1" cy="35.3" rx="84" ry="39" transform="rotate(463.57 886.1 35.3)"/>
-<ellipse cx="895.0" cy="40.0" rx="84" ry="39" transform="rotate(470.00 895.0 40.0)"/>
-<ellipse cx="903.5" cy="45.3" rx="84" ry="39" transform="rotate(476.43 903.5 45.3)"/>
-<ellipse cx="911.5" cy="51.2" rx="84" ry="39" transform="rotate(482.86 911.5 51.2)"/>
-<ellipse cx="919.1" cy="57.8" rx="84" ry="39" transform="rotate(489.29 919.1 57.8)"/>
-<ellipse cx="926.2" cy="64.9" rx="84" ry="39" transform="rotate(495.71 926.2 64.9)"/>
-<ellipse cx="932.8" cy="72.5" rx="84" ry="39" transform="rotate(502.14 932.8 72.5)"/>
-<ellipse cx="938.7" cy="80.5" rx="84" ry="39" transform="rotate(508.57 938.7 80.5)"/>
-<ellipse cx="944.0" cy="89.0" rx="84" ry="39" transform="rotate(515.00 944.0 89.0)"/>
-<ellipse cx="948.7" cy="97.9" rx="84" ry="39" transform="rotate(521.43 948.7 97.9)"/>
-<ellipse cx="952.7" cy="107.0" rx="84" ry="39" transform="rotate(527.86 952.7 107.0)"/>
-<ellipse cx="956.0" cy="116.5" rx="84" ry="39" transform="rotate(534.29 956.0 116.5)"/>
-<ellipse cx="958.6" cy="126.2" rx="84" ry="39" transform="rotate(540.71 958.6 126.2)"/>
-<ellipse cx="960.5" cy="136.0" rx="84" ry="39" transform="rotate(547.14 960.5 136.0)"/>
-<ellipse cx="961.6" cy="146.0" rx="84" ry="39" transform="rotate(553.57 961.6 146.0)"/>
+<g fill="none" stroke="#fff">
+<g class="halo"><g transform="translate(828 156)">
+<circle r="233" stroke-dasharray="1.5 6" stroke="#aaa" stroke-width="2"/>
+<circle cx="233" r="4" transform="rotate(0)" stroke="none" fill="#fff"/><circle cx="233" r="2.7" transform="rotate(30)" stroke="none" fill="#fff"/><circle cx="233" r="2.7" transform="rotate(60)" stroke="none" fill="#fff"/><circle cx="233" r="4" transform="rotate(90)" stroke="none" fill="#fff"/><circle cx="233" r="2.7" transform="rotate(120)" stroke="none" fill="#fff"/><circle cx="233" r="2.7" transform="rotate(150)" stroke="none" fill="#fff"/><circle cx="233" r="4" transform="rotate(180)" stroke="none" fill="#fff"/><circle cx="233" r="2.7" transform="rotate(210)" stroke="none" fill="#fff"/><circle cx="233" r="2.7" transform="rotate(240)" stroke="none" fill="#fff"/><circle cx="233" r="4" transform="rotate(270)" stroke="none" fill="#fff"/><circle cx="233" r="2.7" transform="rotate(300)" stroke="none" fill="#fff"/><circle cx="233" r="2.7" transform="rotate(330)" stroke="none" fill="#fff"/></g></g>
+<g class="heart" stroke-width="1.15" stroke="#ccc"><g transform="translate(828 156)">
+<!-- 15:14 hypotrochoid adapted from the public-domain construction by Josep m batlle and Theki, https://commons.wikimedia.org/wiki/File:Param1a_15_14_1_a14.svg -->
+<defs><path id="petal" d="M50.00,0.00C50.00,5.04 48.16,10.07 44.85,14.00 41.54,17.93 36.78,20.74 31.50,21.79 26.23,22.84 20.48,22.12 15.39,19.70 10.30,17.28 5.91,13.18 3.06,8.12 0.22,3.07 -1.05,-2.90 -0.50,-8.67 0.04,-14.44 2.38,-19.98 6.05,-24.26 9.71,-28.54 14.67,-31.53 19.92,-32.72 25.16,-33.90 30.66,-33.27 35.28,-31.03 39.90,-28.79 43.63,-24.94 45.68,-20.34"/></defs>
+<use href="#petal" transform="rotate(0)"/>
+<use href="#petal" transform="rotate(24)"/>
+<use href="#petal" transform="rotate(48)"/>
+<use href="#petal" transform="rotate(72)"/>
+<use href="#petal" transform="rotate(96)"/>
+<use href="#petal" transform="rotate(120)"/>
+<use href="#petal" transform="rotate(144)"/>
+<use href="#petal" transform="rotate(168)"/>
+<use href="#petal" transform="rotate(192)"/>
+<use href="#petal" transform="rotate(216)"/>
+<use href="#petal" transform="rotate(240)"/>
+<use href="#petal" transform="rotate(264)"/>
+<use href="#petal" transform="rotate(288)"/>
+<use href="#petal" transform="rotate(312)"/>
+<use href="#petal" transform="rotate(336)"/>
+</g></g>
+<g id="orbit"><g transform="translate(828 156)">
+<defs><ellipse id="loop" rx="70" ry="33"/></defs>
+<use href="#loop" transform="rotate(0.000) translate(152.00 0) rotate(30.00)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(3.130) translate(151.52 0) rotate(37.83)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(6.261) translate(150.11 0) rotate(45.65)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(9.391) translate(147.87 0) rotate(53.48)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(12.522) translate(144.98 0) rotate(61.30)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(15.652) translate(141.64 0) rotate(69.13)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(18.783) translate(138.11 0) rotate(76.96)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(21.913) translate(134.65 0) rotate(84.78)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(25.043) translate(131.50 0) rotate(92.61)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(28.174) translate(128.92 0) rotate(100.43)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(31.304) translate(127.08 0) rotate(108.26)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(34.435) translate(126.12 0) rotate(116.09)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(37.565) translate(126.12 0) rotate(123.91)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(40.696) translate(127.08 0) rotate(131.74)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(43.826) translate(128.92 0) rotate(139.57)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(46.957) translate(131.50 0) rotate(147.39)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(50.087) translate(134.65 0) rotate(155.22)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(53.217) translate(138.11 0) rotate(163.04)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(56.348) translate(141.64 0) rotate(170.87)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(59.478) translate(144.98 0) rotate(178.70)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(62.609) translate(147.87 0) rotate(186.52)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(65.739) translate(150.11 0) rotate(194.35)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(68.870) translate(151.52 0) rotate(202.17)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(72.000) translate(152.00 0) rotate(210.00)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(75.130) translate(151.52 0) rotate(217.83)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(78.261) translate(150.11 0) rotate(225.65)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(81.391) translate(147.87 0) rotate(233.48)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(84.522) translate(144.98 0) rotate(241.30)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(87.652) translate(141.64 0) rotate(249.13)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(90.783) translate(138.11 0) rotate(256.96)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(93.913) translate(134.65 0) rotate(264.78)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(97.043) translate(131.50 0) rotate(272.61)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(100.174) translate(128.92 0) rotate(280.43)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(103.304) translate(127.08 0) rotate(288.26)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(106.435) translate(126.12 0) rotate(296.09)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(109.565) translate(126.12 0) rotate(303.91)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(112.696) translate(127.08 0) rotate(311.74)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(115.826) translate(128.92 0) rotate(319.57)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(118.957) translate(131.50 0) rotate(327.39)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(122.087) translate(134.65 0) rotate(335.22)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(125.217) translate(138.11 0) rotate(343.04)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(128.348) translate(141.64 0) rotate(350.87)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(131.478) translate(144.98 0) rotate(358.70)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(134.609) translate(147.87 0) rotate(366.52)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(137.739) translate(150.11 0) rotate(374.35)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(140.870) translate(151.52 0) rotate(382.17)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(144.000) translate(152.00 0) rotate(390.00)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(147.130) translate(151.52 0) rotate(397.83)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(150.261) translate(150.11 0) rotate(405.65)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(153.391) translate(147.87 0) rotate(413.48)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(156.522) translate(144.98 0) rotate(421.30)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(159.652) translate(141.64 0) rotate(429.13)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(162.783) translate(138.11 0) rotate(436.96)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(165.913) translate(134.65 0) rotate(444.78)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(169.043) translate(131.50 0) rotate(452.61)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(172.174) translate(128.92 0) rotate(460.43)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(175.304) translate(127.08 0) rotate(468.26)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(178.435) translate(126.12 0) rotate(476.09)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(181.565) translate(126.12 0) rotate(483.91)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(184.696) translate(127.08 0) rotate(491.74)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(187.826) translate(128.92 0) rotate(499.57)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(190.957) translate(131.50 0) rotate(507.39)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(194.087) translate(134.65 0) rotate(515.22)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(197.217) translate(138.11 0) rotate(523.04)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(200.348) translate(141.64 0) rotate(530.87)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(203.478) translate(144.98 0) rotate(538.70)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(206.609) translate(147.87 0) rotate(546.52)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(209.739) translate(150.11 0) rotate(554.35)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(212.870) translate(151.52 0) rotate(562.17)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(216.000) translate(152.00 0) rotate(570.00)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(219.130) translate(151.52 0) rotate(577.83)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(222.261) translate(150.11 0) rotate(585.65)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(225.391) translate(147.87 0) rotate(593.48)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(228.522) translate(144.98 0) rotate(601.30)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(231.652) translate(141.64 0) rotate(609.13)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(234.783) translate(138.11 0) rotate(616.96)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(237.913) translate(134.65 0) rotate(624.78)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(241.043) translate(131.50 0) rotate(632.61)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(244.174) translate(128.92 0) rotate(640.43)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(247.304) translate(127.08 0) rotate(648.26)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(250.435) translate(126.12 0) rotate(656.09)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(253.565) translate(126.12 0) rotate(663.91)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(256.696) translate(127.08 0) rotate(671.74)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(259.826) translate(128.92 0) rotate(679.57)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(262.957) translate(131.50 0) rotate(687.39)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(266.087) translate(134.65 0) rotate(695.22)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(269.217) translate(138.11 0) rotate(703.04)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(272.348) translate(141.64 0) rotate(710.87)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(275.478) translate(144.98 0) rotate(718.70)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(278.609) translate(147.87 0) rotate(726.52)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(281.739) translate(150.11 0) rotate(734.35)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(284.870) translate(151.52 0) rotate(742.17)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(288.000) translate(152.00 0) rotate(750.00)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(291.130) translate(151.52 0) rotate(757.83)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(294.261) translate(150.11 0) rotate(765.65)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(297.391) translate(147.87 0) rotate(773.48)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(300.522) translate(144.98 0) rotate(781.30)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(303.652) translate(141.64 0) rotate(789.13)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(306.783) translate(138.11 0) rotate(796.96)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(309.913) translate(134.65 0) rotate(804.78)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(313.043) translate(131.50 0) rotate(812.61)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(316.174) translate(128.92 0) rotate(820.43)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(319.304) translate(127.08 0) rotate(828.26)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(322.435) translate(126.12 0) rotate(836.09)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(325.565) translate(126.12 0) rotate(843.91)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(328.696) translate(127.08 0) rotate(851.74)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(331.826) translate(128.92 0) rotate(859.57)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(334.957) translate(131.50 0) rotate(867.39)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(338.087) translate(134.65 0) rotate(875.22)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(341.217) translate(138.11 0) rotate(883.04)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(344.348) translate(141.64 0) rotate(890.87)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(347.478) translate(144.98 0) rotate(898.70)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(350.609) translate(147.87 0) rotate(906.52)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(353.739) translate(150.11 0) rotate(914.35)" stroke-width="1.25"/>
+<use href="#loop" transform="rotate(356.870) translate(151.52 0) rotate(922.17)" stroke-width="1.25"/>
+</g></g>
 </g>
 <g id="mark" transform="translate(-45 48) scale(.56)" stroke="white" stroke-width="30" fill="none" stroke-linecap="round"><path pathLength="1" d="M188 180H328A70 70 0 1 0 307.5 229.5" style="animation-delay:0.00s"/><path pathLength="1" d="M378 50V250" style="animation-delay:0.12s"/><path pathLength="1" d="M378 180a70 70 0 1 1 140 0a70 70 0 1 1 -140 0" style="animation-delay:0.24s"/><path pathLength="1" d="M568 75A50 50 0 1 1 611 150A50 50 0 1 1 568 225" style="animation-delay:0.36s"/><path pathLength="1" d="M716 105a55 55 0 0 1 110 0V195a55 55 0 0 1 -110 0Z" style="animation-delay:0.48s"/><path pathLength="1" d="M871 110V180a70 70 0 0 0 140 0" style="animation-delay:0.60s"/><path pathLength="1" d="M1011 110V250" style="animation-delay:0.72s"/></g><g class="mono" fill="#ccc" font-size="21" letter-spacing="2">
 <text x="53" y="258">SOFTWARE</text><path d="M180 252H210" stroke="#aaa"/><text x="228" y="258">TOOLS &amp; EXPERIMENTS</text></g>
