@@ -16,7 +16,7 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: eb30u
-          outputs: assets/snake.svg?color_snake=#8a8a8a&color_dots=#1b1b1f,#45454b,#717178,#a8a8ae,#e8e8ec
+          outputs: assets/snake.svg?color_snake=#ffbc72&color_dots=#222847,#504983,#8876c7,#b6aafa,#6be8dd
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
