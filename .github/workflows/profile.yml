@@ -17,6 +17,7 @@ jobs:
         with:
           github_user_name: eb30u
           outputs: assets/snake.svg?color_snake=#ffffff&color_dots=#1c1c1c,#444444,#707070,#a0a0a0,#d4d4d4
+      - run: python3 scripts/arcade.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
