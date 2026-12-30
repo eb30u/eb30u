@@ -18,7 +18,7 @@ def fetch():
         raise SystemExit(out["errors"])
     return out["data"]["user"]
 
-def render(user, mobile=False):
+def render(user, mobile=False, full=False):
     c = user["contributionsCollection"]
     repos = user["repositories"]
     stats = [("Contributions", c["contributionCalendar"]["totalContributions"]),
@@ -33,21 +33,24 @@ def render(user, mobile=False):
         for edge in languages["edges"]:
             name = edge["node"]["name"]
             sizes[name] = sizes.get(name, 0) + edge["size"]
-    top = sorted(sizes.items(), key=lambda item: -item[1])[:12]
+    top = sorted(sizes.items(), key=lambda item: -item[1])
+    if not full:
+        top = top[:16]
     cols = 2 if mobile else 4
     width = cols * 292
     rows = (len(top) + cols - 1) // cols
-    height = (108 if mobile else 97) + rows * 43
+    divider = 0 if full else (65 if mobile else 54)
+    height = divider + 43 + rows * 43
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
            f'viewBox="0 0 {width} {height}" font-family="Segoe UI,Arial,sans-serif" fill="#fff">',
            '<style>@media(prefers-reduced-motion:no-preference){.arc{animation:fill 1s ease-out backwards}'
            '@keyframes fill{from{stroke-dasharray:0 100}}}</style>',
-           f'<rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="13" fill="#080808" stroke="#303030"/>']
+           f'<rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="13" fill="#000"/>']
 
     def text(x, y, label, size, color="#fff", attrs=""):
         svg.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" {attrs}>{escape(str(label))}</text>')
 
-    for i, (label, value) in enumerate(stats):
+    for i, (label, value) in enumerate([] if full else stats):
         x = (i + .5) * width / 4
         if not mobile:
             text(x-40, 37, f"{value:,}", 27, attrs='text-anchor="end" font-weight="600"')
@@ -55,9 +58,8 @@ def render(user, mobile=False):
             continue
         text(x, 32, f"{value:,}", 29, attrs='text-anchor="middle" font-weight="600"')
         text(x, 55, label, 17, "#bcbcbc", 'text-anchor="middle"')
-    divider = 65 if mobile else 54
     svg.append(f'<path d="M0 {divider}H{width}" stroke="#333"/>')
-    text(22, divider+24, "LANGUAGES", 15, "#ddd", 'letter-spacing="2" font-weight="600"')
+    text(22, divider+24, f"{len(sizes)} LANGUAGES" if full else f"TOP {len(top)} OF {len(sizes)} LANGUAGES", 15, "#ddd", 'letter-spacing="2" font-weight="600"')
     text(width-22, divider+24, "BY CODE SIZE", 14, "#aaa", 'letter-spacing="2" text-anchor="end"')
     for i, (name, count) in enumerate(top):
         col, row = divmod(i, rows)
@@ -68,8 +70,8 @@ def render(user, mobile=False):
         svg.append(f'<g transform="translate({x+34} {y}) rotate(-90)" fill="none" stroke-width="3.8">'
                    '<circle r="12" stroke="#393939"/>'
                    f'<circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="{pct:.5f} 100" '
-                   f'style="animation-delay:{i*45}ms"/></g>')
-        text(x+60, y+6, name, min(20, 235/len(name)))
+                   f'style="animation-delay:{(i % 16)*45}ms"/></g>')
+        text(x+60, y+6, name, min(20, 212/len(name)))
         text(x+270, y+6, f"{pct:.2f}%" if pct >= .01 else "<0.01%", 17, "#ccc",
              'font-family="Consolas,monospace" text-anchor="end"')
     return "\n".join(svg + ["</svg>"])
@@ -77,6 +79,8 @@ def render(user, mobile=False):
 
 if __name__ == "__main__":
     user = fetch()
-    for name, mobile in [("activity", False), ("activity-mobile", True)]:
-        with open(f"assets/{name}.svg", "w", encoding="utf-8") as output:
-            output.write(render(user, mobile))
+    for name, full in [("activity", False), ("languages", True)]:
+        for suffix, mobile in [("", False), ("-mobile", True)]:
+            svg = render(user, mobile, full)
+            with open(f"assets/{name}{suffix}.svg", "w", encoding="utf-8") as output:
+                output.write(svg)

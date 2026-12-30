@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 88" width="430" height="88" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-
-<rect x=".5" y=".5" width="429" height="87" rx="12" fill="#080808" stroke="#303030"/>
-<g transform="translate(24 24)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="13"/><path d="M26 26L37 37M10 16H22M16 10V22"/></g>
-<text x="88" y="55" font-size="33" font-weight="600" fill="#fff">PhotonSearch</text>
-
-<path d="M380 55L403 32M383 32H403V52" fill="none" stroke="#aaa" stroke-width="2"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="189" viewBox="0 0 620 189" fill="white" font-family="Helvetica Neue,Arial,sans-serif">
+<style>text{font-kerning:normal}.mono{font-family:Consolas,monospace}@media(prefers-reduced-motion:no-preference){@keyframes search{0%,8%{width:0}55%,85%{width:122px}100%{width:0}}.typed{animation:search 5s steps(10) infinite}}</style>
+<rect width="620" height="189" rx="12" fill="#000"/>
+<g transform="translate(5 47) scale(.58)"><defs><clipPath id="type"><rect class="typed" x="94" y="62" width="122" height="40"/></clipPath></defs>
+<rect x="26" y="50" width="308" height="64" rx="14" stroke="#aaa" stroke-width="1.6" fill="#111"/>
+<circle cx="60" cy="79" r="11" fill="none" stroke="white" stroke-width="3"/><path d="M68 87l10 10M308 74v10h-17l6 -6m-6 6l6 6" stroke="white" stroke-width="3" fill="none"/>
+<text x="94" y="89" class="mono" font-size="20" textLength="120" lengthAdjust="spacingAndGlyphs" clip-path="url(#type)">calculator</text></g><path d="M212 26V163" stroke="#333"/><path d="M560 56l24 -24m-24 0h24v24" fill="none" stroke="white" stroke-width="2.6"/><text x="235" y="55" font-size="33" font-weight="600" letter-spacing="-1">PhotonSearch</text><text x="235" y="89" font-size="21" fill="#ccc">Press Alt + Space to find apps</text><text x="235" y="115" font-size="21" fill="#ccc">and files. Switch to notes,</text><text x="235" y="141" font-size="21" fill="#ccc">reminders or media controls.</text></svg>

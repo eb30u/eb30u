@@ -1,8 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 88" width="430" height="88" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-<style>@media(prefers-reduced-motion:no-preference){path{transform-origin:0px 20px;animation:wave 1.3s ease-in-out infinite alternate}@keyframes wave{to{transform:scaleY(.32)}}}</style>
-<rect x=".5" y=".5" width="429" height="87" rx="12" fill="#080808" stroke="#303030"/>
-<g transform="translate(24 24)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16v8" style="animation-delay:-0.00s"/><path d="M9 9v22" style="animation-delay:-0.31s"/><path d="M16 3v34" style="animation-delay:-0.62s"/><path d="M23 12v16" style="animation-delay:-0.93s"/><path d="M30 7v26" style="animation-delay:-1.24s"/><path d="M37 16v8" style="animation-delay:-1.55s"/></g>
-<text x="88" y="55" font-size="33" font-weight="600" fill="#fff">Hex API</text>
-
-<path d="M380 55L403 32M383 32H403V52" fill="none" stroke="#aaa" stroke-width="2"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="189" viewBox="0 0 620 189" fill="white" font-family="Helvetica Neue,Arial,sans-serif">
+<style>text{font-kerning:normal}.mono{font-family:Consolas,monospace}@media(prefers-reduced-motion:no-preference){.bar{animation:voice .62s ease-in-out infinite alternate;transform-origin:0px 82px}@keyframes voice{from{transform:scaleY(.12)}to{transform:scaleY(1)}}}</style>
+<rect width="620" height="189" rx="12" fill="#000"/>
+<g transform="translate(5 47) scale(.58)"><path class="bar" d="M26 78.0v8.0" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.00s"/>
+<path class="bar" d="M33 75.6v12.7" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.42s"/>
+<path class="bar" d="M40 64.1v35.8" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.79s"/>
+<path class="bar" d="M47 56.1v51.8" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.04s"/>
+<path class="bar" d="M54 46.7v70.7" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.14s"/>
+<path class="bar" d="M61 29.6v104.9" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.08s"/>
+<path class="bar" d="M68 47.7v68.5" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.89s"/>
+<path class="bar" d="M75 31.8v100.4" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.58s"/>
+<path class="bar" d="M82 58.7v46.6" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.22s"/>
+<path class="bar" d="M89 61.5v40.9" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:--0.13s"/>
+<path class="bar" d="M96 73.5v17.0" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:--0.41s"/>
+<path class="bar" d="M103 77.9v8.3" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:--0.57s"/>
+<path class="bar" d="M110 75.6v12.7" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:--0.58s"/>
+<path class="bar" d="M117 71.1v21.9" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:--0.43s"/>
+<path class="bar" d="M124 51.4v61.1" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:--0.14s"/>
+<path class="bar" d="M131 53.9v56.3" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.25s"/>
+<path class="bar" d="M138 32.7v98.7" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.68s"/>
+<path class="bar" d="M145 37.0v90.0" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.09s"/>
+<path class="bar" d="M152 44.7v74.6" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.42s"/>
+<path class="bar" d="M159 43.6v76.8" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.63s"/>
+<path class="bar" d="M166 66.0v32.0" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.69s"/>
+<path class="bar" d="M173 69.7v24.5" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.59s"/>
+<path class="bar" d="M180 77.5v9.0" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.35s"/>
+<path class="bar" d="M187 76.8v10.3" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.03s"/>
+<path class="bar" d="M194 70.5v23.0" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.67s"/>
+<path class="bar" d="M201 62.3v39.4" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.33s"/>
+<path class="bar" d="M208 41.7v80.7" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.08s"/>
+<path class="bar" d="M215 50.6v62.8" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:--0.04s"/>
+<path class="bar" d="M222 24.4v115.1" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.00s"/>
+<path class="bar" d="M229 47.5v69.0" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.19s"/>
+<path class="bar" d="M236 44.1v75.8" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.51s"/>
+<path class="bar" d="M243 58.4v47.3" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.92s"/>
+<path class="bar" d="M250 70.8v22.3" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.35s"/>
+<path class="bar" d="M257 76.2v11.5" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.75s"/>
+<path class="bar" d="M264 77.7v8.5" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-2.05s"/>
+<path class="bar" d="M271 70.8v22.3" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-2.22s"/>
+<path class="bar" d="M278 65.6v32.8" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-2.23s"/>
+<path class="bar" d="M285 48.4v67.1" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-2.08s"/>
+<path class="bar" d="M292 39.7v84.6" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.82s"/>
+<path class="bar" d="M299 43.2v77.6" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.47s"/>
+<path class="bar" d="M306 27.7v108.5" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-1.11s"/>
+<path class="bar" d="M313 54.7v54.5" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.80s"/>
+<path class="bar" d="M320 50.4v63.2" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.58s"/>
+<path class="bar" d="M327 69.4v25.1" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.51s"/>
+<path class="bar" d="M334 75.3v13.3" stroke="white" stroke-width="4" stroke-linecap="round" style="animation-delay:-0.59s"/>
+</g><path d="M212 26V163" stroke="#333"/><path d="M560 56l24 -24m-24 0h24v24" fill="none" stroke="white" stroke-width="2.6"/><text x="235" y="55" font-size="33" font-weight="600" letter-spacing="-1">Hex API</text><text x="235" y="89" font-size="21" fill="#ccc">Dictate in English or Persian</text><text x="235" y="115" font-size="21" fill="#ccc">on Windows. Translate Persian</text><text x="235" y="141" font-size="21" fill="#ccc">speech to English offline.</text></svg>
