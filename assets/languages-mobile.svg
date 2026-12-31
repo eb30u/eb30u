@@ -4,286 +4,286 @@
 <path d="M0 0H584" stroke="#333"/>
 <text x="22" y="24" font-size="15" fill="#ddd" letter-spacing="2" font-weight="600">71 LANGUAGES</text>
 <text x="562" y="24" font-size="14" fill="#aaa" letter-spacing="2" text-anchor="end">BY CODE SIZE</text>
-<g transform="translate(34 54) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="22.34530 100" style="animation-delay:0ms"/></g>
+<g transform="translate(34 54) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="22.26237 100" style="animation-delay:0ms"/></g>
 <text x="60" y="60" font-size="20" fill="#fff" >Kotlin</text>
-<text x="270" y="60" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">22.35%</text>
+<text x="270" y="60" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">22.26%</text>
 <path d="M20 76h252" stroke="#262626"/>
-<g transform="translate(34 97) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="22.09810 100" style="animation-delay:45ms"/></g>
+<g transform="translate(34 97) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="22.14043 100" style="animation-delay:45ms"/></g>
 <text x="60" y="103" font-size="20" fill="#fff" >Rust</text>
-<text x="270" y="103" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">22.10%</text>
+<text x="270" y="103" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">22.14%</text>
 <path d="M20 119h252" stroke="#262626"/>
-<g transform="translate(34 140) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="17.16312 100" style="animation-delay:90ms"/></g>
+<g transform="translate(34 140) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="17.24195 100" style="animation-delay:90ms"/></g>
 <text x="60" y="146" font-size="20" fill="#fff" >HTML</text>
-<text x="270" y="146" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">17.16%</text>
+<text x="270" y="146" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">17.24%</text>
 <path d="M20 162h252" stroke="#262626"/>
-<g transform="translate(34 183) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="10.74909 100" style="animation-delay:135ms"/></g>
+<g transform="translate(34 183) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="10.74693 100" style="animation-delay:135ms"/></g>
 <text x="60" y="189" font-size="20" fill="#fff" >TypeScript</text>
 <text x="270" y="189" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">10.75%</text>
 <path d="M20 205h252" stroke="#262626"/>
-<g transform="translate(34 226) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="10.52140 100" style="animation-delay:180ms"/></g>
+<g transform="translate(34 226) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="10.54143 100" style="animation-delay:180ms"/></g>
 <text x="60" y="232" font-size="20" fill="#fff" >Python</text>
-<text x="270" y="232" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">10.52%</text>
+<text x="270" y="232" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">10.54%</text>
 <path d="M20 248h252" stroke="#262626"/>
-<g transform="translate(34 269) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="3.00430 100" style="animation-delay:225ms"/></g>
+<g transform="translate(34 269) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="2.99315 100" style="animation-delay:225ms"/></g>
 <text x="60" y="275" font-size="20" fill="#fff" >Lua</text>
-<text x="270" y="275" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">3.00%</text>
+<text x="270" y="275" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">2.99%</text>
 <path d="M20 291h252" stroke="#262626"/>
 <g transform="translate(34 312) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="2.00786 100" style="animation-delay:270ms"/></g>
 <text x="60" y="318" font-size="20" fill="#fff" >CSS</text>
 <text x="270" y="318" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">2.01%</text>
 <path d="M20 334h252" stroke="#262626"/>
-<g transform="translate(34 355) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="1.66784 100" style="animation-delay:315ms"/></g>
+<g transform="translate(34 355) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="1.66165 100" style="animation-delay:315ms"/></g>
 <text x="60" y="361" font-size="20" fill="#fff" >JavaScript</text>
-<text x="270" y="361" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">1.67%</text>
+<text x="270" y="361" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">1.66%</text>
 <path d="M20 377h252" stroke="#262626"/>
-<g transform="translate(34 398) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.70677 100" style="animation-delay:360ms"/></g>
+<g transform="translate(34 398) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.70414 100" style="animation-delay:360ms"/></g>
 <text x="60" y="404" font-size="20" fill="#fff" >PowerShell</text>
-<text x="270" y="404" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.71%</text>
+<text x="270" y="404" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.70%</text>
 <path d="M20 420h252" stroke="#262626"/>
-<g transform="translate(34 441) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.43228 100" style="animation-delay:405ms"/></g>
+<g transform="translate(34 441) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.43068 100" style="animation-delay:405ms"/></g>
 <text x="60" y="447" font-size="20" fill="#fff" >COBOL</text>
 <text x="270" y="447" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.43%</text>
 <path d="M20 463h252" stroke="#262626"/>
-<g transform="translate(34 484) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.32196 100" style="animation-delay:450ms"/></g>
+<g transform="translate(34 484) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.32077 100" style="animation-delay:450ms"/></g>
 <text x="60" y="490" font-size="20" fill="#fff" >Shell</text>
 <text x="270" y="490" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.32%</text>
 <path d="M20 506h252" stroke="#262626"/>
-<g transform="translate(34 527) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.28389 100" style="animation-delay:495ms"/></g>
+<g transform="translate(34 527) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.28284 100" style="animation-delay:495ms"/></g>
 <text x="60" y="533" font-size="20" fill="#fff" >C#</text>
 <text x="270" y="533" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.28%</text>
 <path d="M20 549h252" stroke="#262626"/>
-<g transform="translate(34 570) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.25000 100" style="animation-delay:540ms"/></g>
+<g transform="translate(34 570) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.24908 100" style="animation-delay:540ms"/></g>
 <text x="60" y="576" font-size="20" fill="#fff" >VBScript</text>
 <text x="270" y="576" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.25%</text>
 <path d="M20 592h252" stroke="#262626"/>
-<g transform="translate(34 613) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.23421 100" style="animation-delay:585ms"/></g>
+<g transform="translate(34 613) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.23334 100" style="animation-delay:585ms"/></g>
 <text x="60" y="619" font-size="20" fill="#fff" >FreeBASIC</text>
 <text x="270" y="619" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.23%</text>
 <path d="M20 635h252" stroke="#262626"/>
-<g transform="translate(34 656) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.23394 100" style="animation-delay:630ms"/></g>
+<g transform="translate(34 656) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.23307 100" style="animation-delay:630ms"/></g>
 <text x="60" y="662" font-size="20" fill="#fff" >Ada</text>
 <text x="270" y="662" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.23%</text>
 <path d="M20 678h252" stroke="#262626"/>
-<g transform="translate(34 699) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.23032 100" style="animation-delay:675ms"/></g>
+<g transform="translate(34 699) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.22947 100" style="animation-delay:675ms"/></g>
 <text x="60" y="705" font-size="20" fill="#fff" >Fortran</text>
 <text x="270" y="705" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.23%</text>
 <path d="M20 721h252" stroke="#262626"/>
-<g transform="translate(34 742) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.22952 100" style="animation-delay:0ms"/></g>
+<g transform="translate(34 742) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.22867 100" style="animation-delay:0ms"/></g>
 <text x="60" y="748" font-size="20" fill="#fff" >Elm</text>
 <text x="270" y="748" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.23%</text>
 <path d="M20 764h252" stroke="#262626"/>
-<g transform="translate(34 785) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.22813 100" style="animation-delay:45ms"/></g>
+<g transform="translate(34 785) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.22728 100" style="animation-delay:45ms"/></g>
 <text x="60" y="791" font-size="20" fill="#fff" >Gleam</text>
 <text x="270" y="791" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.23%</text>
 <path d="M20 807h252" stroke="#262626"/>
-<g transform="translate(34 828) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.22566 100" style="animation-delay:90ms"/></g>
+<g transform="translate(34 828) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.22482 100" style="animation-delay:90ms"/></g>
 <text x="60" y="834" font-size="12.470588235294118" fill="#fff" >Visual Basic .NET</text>
-<text x="270" y="834" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.23%</text>
+<text x="270" y="834" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.22%</text>
 <path d="M20 850h252" stroke="#262626"/>
-<g transform="translate(34 871) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.19084 100" style="animation-delay:135ms"/></g>
+<g transform="translate(34 871) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.19013 100" style="animation-delay:135ms"/></g>
 <text x="60" y="877" font-size="20" fill="#fff" >Fennel</text>
 <text x="270" y="877" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.19%</text>
 <path d="M20 893h252" stroke="#262626"/>
-<g transform="translate(34 914) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.18649 100" style="animation-delay:180ms"/></g>
+<g transform="translate(34 914) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.18579 100" style="animation-delay:180ms"/></g>
 <text x="60" y="920" font-size="20" fill="#fff" >Haxe</text>
 <text x="270" y="920" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.19%</text>
 <path d="M20 936h252" stroke="#262626"/>
-<g transform="translate(34 957) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.18444 100" style="animation-delay:225ms"/></g>
+<g transform="translate(34 957) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.18376 100" style="animation-delay:225ms"/></g>
 <text x="60" y="963" font-size="20" fill="#fff" >Groovy</text>
 <text x="270" y="963" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.18%</text>
 <path d="M20 979h252" stroke="#262626"/>
-<g transform="translate(34 1000) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.18442 100" style="animation-delay:270ms"/></g>
+<g transform="translate(34 1000) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.18374 100" style="animation-delay:270ms"/></g>
 <text x="60" y="1006" font-size="20" fill="#fff" >Pascal</text>
 <text x="270" y="1006" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.18%</text>
 <path d="M20 1022h252" stroke="#262626"/>
-<g transform="translate(34 1043) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.17801 100" style="animation-delay:315ms"/></g>
+<g transform="translate(34 1043) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.17735 100" style="animation-delay:315ms"/></g>
 <text x="60" y="1049" font-size="20" fill="#fff" >AutoHotkey</text>
 <text x="270" y="1049" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.18%</text>
 <path d="M20 1065h252" stroke="#262626"/>
-<g transform="translate(34 1086) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.17649 100" style="animation-delay:360ms"/></g>
+<g transform="translate(34 1086) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.17584 100" style="animation-delay:360ms"/></g>
 <text x="60" y="1092" font-size="20" fill="#fff" >PureScript</text>
 <text x="270" y="1092" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.18%</text>
 <path d="M20 1108h252" stroke="#262626"/>
-<g transform="translate(34 1129) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.17618 100" style="animation-delay:405ms"/></g>
+<g transform="translate(34 1129) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.17553 100" style="animation-delay:405ms"/></g>
 <text x="60" y="1135" font-size="20" fill="#fff" >ReScript</text>
 <text x="270" y="1135" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.18%</text>
 <path d="M20 1151h252" stroke="#262626"/>
-<g transform="translate(34 1172) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.17578 100" style="animation-delay:450ms"/></g>
+<g transform="translate(34 1172) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.17513 100" style="animation-delay:450ms"/></g>
 <text x="60" y="1178" font-size="20" fill="#fff" >Erlang</text>
 <text x="270" y="1178" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.18%</text>
 <path d="M20 1194h252" stroke="#262626"/>
-<g transform="translate(34 1215) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.17323 100" style="animation-delay:495ms"/></g>
+<g transform="translate(34 1215) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.17259 100" style="animation-delay:495ms"/></g>
 <text x="60" y="1221" font-size="20" fill="#fff" >Java</text>
 <text x="270" y="1221" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.17%</text>
 <path d="M20 1237h252" stroke="#262626"/>
-<g transform="translate(34 1258) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16758 100" style="animation-delay:540ms"/></g>
+<g transform="translate(34 1258) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16696 100" style="animation-delay:540ms"/></g>
 <text x="60" y="1264" font-size="20" fill="#fff" >Zig</text>
 <text x="270" y="1264" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.17%</text>
 <path d="M20 1280h252" stroke="#262626"/>
-<g transform="translate(34 1301) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16664 100" style="animation-delay:585ms"/></g>
+<g transform="translate(34 1301) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16602 100" style="animation-delay:585ms"/></g>
 <text x="60" y="1307" font-size="20" fill="#fff" >C3</text>
 <text x="270" y="1307" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.17%</text>
 <path d="M20 1323h252" stroke="#262626"/>
-<g transform="translate(34 1344) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16582 100" style="animation-delay:630ms"/></g>
+<g transform="translate(34 1344) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16521 100" style="animation-delay:630ms"/></g>
 <text x="60" y="1350" font-size="20" fill="#fff" >C++</text>
 <text x="270" y="1350" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.17%</text>
 <path d="M20 1366h252" stroke="#262626"/>
-<g transform="translate(34 1387) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16469 100" style="animation-delay:675ms"/></g>
+<g transform="translate(34 1387) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16407 100" style="animation-delay:675ms"/></g>
 <text x="60" y="1393" font-size="20" fill="#fff" >Squirrel</text>
 <text x="270" y="1393" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.16%</text>
 <path d="M20 1409h252" stroke="#262626"/>
-<g transform="translate(34 1430) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16387 100" style="animation-delay:0ms"/></g>
+<g transform="translate(34 1430) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16326 100" style="animation-delay:0ms"/></g>
 <text x="60" y="1436" font-size="20" fill="#fff" >Elixir</text>
 <text x="270" y="1436" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.16%</text>
 <path d="M20 1452h252" stroke="#262626"/>
-<g transform="translate(34 1473) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16249 100" style="animation-delay:45ms"/></g>
+<g transform="translate(34 1473) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16189 100" style="animation-delay:45ms"/></g>
 <text x="60" y="1479" font-size="19.272727272727273" fill="#fff" >Common Lisp</text>
 <text x="270" y="1479" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.16%</text>
 <path d="M20 1495h252" stroke="#262626"/>
-<g transform="translate(34 1516) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16072 100" style="animation-delay:90ms"/></g>
+<g transform="translate(34 1516) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.16012 100" style="animation-delay:90ms"/></g>
 <text x="60" y="1522" font-size="20" fill="#fff" >Scheme</text>
 <text x="270" y="1522" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.16%</text>
 <path d="M20 1538h252" stroke="#262626"/>
-<g transform="translate(34 1559) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15905 100" style="animation-delay:135ms"/></g>
+<g transform="translate(34 1559) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15846 100" style="animation-delay:135ms"/></g>
 <text x="60" y="1565" font-size="20" fill="#fff" >Prolog</text>
 <text x="270" y="1565" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.16%</text>
-<g transform="translate(326 54) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15862 100" style="animation-delay:180ms"/></g>
+<g transform="translate(326 54) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15803 100" style="animation-delay:180ms"/></g>
 <text x="352" y="60" font-size="20" fill="#fff" >Wren</text>
 <text x="562" y="60" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.16%</text>
 <path d="M312 76h252" stroke="#262626"/>
-<g transform="translate(326 97) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15674 100" style="animation-delay:225ms"/></g>
+<g transform="translate(326 97) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15616 100" style="animation-delay:225ms"/></g>
 <text x="352" y="103" font-size="20" fill="#fff" >PHP</text>
 <text x="562" y="103" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.16%</text>
 <path d="M312 119h252" stroke="#262626"/>
-<g transform="translate(326 140) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15640 100" style="animation-delay:270ms"/></g>
+<g transform="translate(326 140) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15582 100" style="animation-delay:270ms"/></g>
 <text x="352" y="146" font-size="20" fill="#fff" >Dart</text>
 <text x="562" y="146" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.16%</text>
 <path d="M312 162h252" stroke="#262626"/>
-<g transform="translate(326 183) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15528 100" style="animation-delay:315ms"/></g>
+<g transform="translate(326 183) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15470 100" style="animation-delay:315ms"/></g>
 <text x="352" y="189" font-size="20" fill="#fff" >D</text>
-<text x="562" y="189" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.16%</text>
+<text x="562" y="189" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.15%</text>
 <path d="M312 205h252" stroke="#262626"/>
-<g transform="translate(326 226) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15325 100" style="animation-delay:360ms"/></g>
+<g transform="translate(326 226) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15268 100" style="animation-delay:360ms"/></g>
 <text x="352" y="232" font-size="20" fill="#fff" >C</text>
 <text x="562" y="232" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.15%</text>
 <path d="M312 248h252" stroke="#262626"/>
-<g transform="translate(326 269) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15304 100" style="animation-delay:405ms"/></g>
+<g transform="translate(326 269) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.15247 100" style="animation-delay:405ms"/></g>
 <text x="352" y="275" font-size="20" fill="#fff" >Raku</text>
 <text x="562" y="275" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.15%</text>
 <path d="M312 291h252" stroke="#262626"/>
-<g transform="translate(326 312) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.14723 100" style="animation-delay:450ms"/></g>
+<g transform="translate(326 312) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.14669 100" style="animation-delay:450ms"/></g>
 <text x="352" y="318" font-size="20" fill="#fff" >Pony</text>
 <text x="562" y="318" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.15%</text>
 <path d="M312 334h252" stroke="#262626"/>
-<g transform="translate(326 355) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.14302 100" style="animation-delay:495ms"/></g>
+<g transform="translate(326 355) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.14249 100" style="animation-delay:495ms"/></g>
 <text x="352" y="361" font-size="20" fill="#fff" >AutoIt</text>
 <text x="562" y="361" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.14%</text>
 <path d="M312 377h252" stroke="#262626"/>
-<g transform="translate(326 398) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.14031 100" style="animation-delay:540ms"/></g>
+<g transform="translate(326 398) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.13979 100" style="animation-delay:540ms"/></g>
 <text x="352" y="404" font-size="20" fill="#fff" >Tcl</text>
 <text x="562" y="404" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.14%</text>
 <path d="M312 420h252" stroke="#262626"/>
-<g transform="translate(326 441) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.13892 100" style="animation-delay:585ms"/></g>
+<g transform="translate(326 441) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.13840 100" style="animation-delay:585ms"/></g>
 <text x="352" y="447" font-size="20" fill="#fff" >F#</text>
 <text x="562" y="447" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.14%</text>
 <path d="M312 463h252" stroke="#262626"/>
-<g transform="translate(326 484) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.13629 100" style="animation-delay:630ms"/></g>
+<g transform="translate(326 484) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.13579 100" style="animation-delay:630ms"/></g>
 <text x="352" y="490" font-size="20" fill="#fff" >Julia</text>
 <text x="562" y="490" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.14%</text>
 <path d="M312 506h252" stroke="#262626"/>
-<g transform="translate(326 527) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.13252 100" style="animation-delay:675ms"/></g>
+<g transform="translate(326 527) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.13202 100" style="animation-delay:675ms"/></g>
 <text x="352" y="533" font-size="20" fill="#fff" >Janet</text>
 <text x="562" y="533" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.13%</text>
 <path d="M312 549h252" stroke="#262626"/>
-<g transform="translate(326 570) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.13047 100" style="animation-delay:0ms"/></g>
+<g transform="translate(326 570) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12999 100" style="animation-delay:0ms"/></g>
 <text x="352" y="576" font-size="20" fill="#fff" >Awk</text>
 <text x="562" y="576" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.13%</text>
 <path d="M312 592h252" stroke="#262626"/>
-<g transform="translate(326 613) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12991 100" style="animation-delay:45ms"/></g>
+<g transform="translate(326 613) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12943 100" style="animation-delay:45ms"/></g>
 <text x="352" y="619" font-size="20" fill="#fff" >Clojure</text>
 <text x="562" y="619" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.13%</text>
 <path d="M312 635h252" stroke="#262626"/>
-<g transform="translate(326 656) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12915 100" style="animation-delay:90ms"/></g>
+<g transform="translate(326 656) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12867 100" style="animation-delay:90ms"/></g>
 <text x="352" y="662" font-size="20" fill="#fff" >Odin</text>
 <text x="562" y="662" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.13%</text>
 <path d="M312 678h252" stroke="#262626"/>
-<g transform="translate(326 699) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12847 100" style="animation-delay:135ms"/></g>
+<g transform="translate(326 699) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12800 100" style="animation-delay:135ms"/></g>
 <text x="352" y="705" font-size="20" fill="#fff" >Scala</text>
 <text x="562" y="705" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.13%</text>
 <path d="M312 721h252" stroke="#262626"/>
-<g transform="translate(326 742) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12290 100" style="animation-delay:180ms"/></g>
+<g transform="translate(326 742) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12245 100" style="animation-delay:180ms"/></g>
 <text x="352" y="748" font-size="20" fill="#fff" >Perl</text>
 <text x="562" y="748" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.12%</text>
 <path d="M312 764h252" stroke="#262626"/>
-<g transform="translate(326 785) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12282 100" style="animation-delay:225ms"/></g>
+<g transform="translate(326 785) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12236 100" style="animation-delay:225ms"/></g>
 <text x="352" y="791" font-size="20" fill="#fff" >J</text>
 <text x="562" y="791" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.12%</text>
 <path d="M312 807h252" stroke="#262626"/>
-<g transform="translate(326 828) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12253 100" style="animation-delay:270ms"/></g>
+<g transform="translate(326 828) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12207 100" style="animation-delay:270ms"/></g>
 <text x="352" y="834" font-size="20" fill="#fff" >Nim</text>
 <text x="562" y="834" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.12%</text>
 <path d="M312 850h252" stroke="#262626"/>
-<g transform="translate(326 871) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12191 100" style="animation-delay:315ms"/></g>
+<g transform="translate(326 871) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.12146 100" style="animation-delay:315ms"/></g>
 <text x="352" y="877" font-size="20" fill="#fff" >Racket</text>
 <text x="562" y="877" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.12%</text>
 <path d="M312 893h252" stroke="#262626"/>
-<g transform="translate(326 914) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.11839 100" style="animation-delay:360ms"/></g>
+<g transform="translate(326 914) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.11796 100" style="animation-delay:360ms"/></g>
 <text x="352" y="920" font-size="20" fill="#fff" >Go</text>
 <text x="562" y="920" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.12%</text>
 <path d="M312 936h252" stroke="#262626"/>
-<g transform="translate(326 957) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.11202 100" style="animation-delay:405ms"/></g>
+<g transform="translate(326 957) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.11160 100" style="animation-delay:405ms"/></g>
 <text x="352" y="963" font-size="20" fill="#fff" >Hy</text>
 <text x="562" y="963" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.11%</text>
 <path d="M312 979h252" stroke="#262626"/>
-<g transform="translate(326 1000) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.11057 100" style="animation-delay:450ms"/></g>
+<g transform="translate(326 1000) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.11016 100" style="animation-delay:450ms"/></g>
 <text x="352" y="1006" font-size="20" fill="#fff" >Ruby</text>
 <text x="562" y="1006" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.11%</text>
 <path d="M312 1022h252" stroke="#262626"/>
-<g transform="translate(326 1043) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.11018 100" style="animation-delay:495ms"/></g>
+<g transform="translate(326 1043) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.10977 100" style="animation-delay:495ms"/></g>
 <text x="352" y="1049" font-size="20" fill="#fff" >Crystal</text>
 <text x="562" y="1049" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.11%</text>
 <path d="M312 1065h252" stroke="#262626"/>
-<g transform="translate(326 1086) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.10801 100" style="animation-delay:540ms"/></g>
+<g transform="translate(326 1086) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.10761 100" style="animation-delay:540ms"/></g>
 <text x="352" y="1092" font-size="20" fill="#fff" >Haskell</text>
 <text x="562" y="1092" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.11%</text>
 <path d="M312 1108h252" stroke="#262626"/>
-<g transform="translate(326 1129) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.10503 100" style="animation-delay:585ms"/></g>
+<g transform="translate(326 1129) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.10464 100" style="animation-delay:585ms"/></g>
 <text x="352" y="1135" font-size="20" fill="#fff" >R</text>
-<text x="562" y="1135" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.11%</text>
+<text x="562" y="1135" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.10%</text>
 <path d="M312 1151h252" stroke="#262626"/>
-<g transform="translate(326 1172) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.09714 100" style="animation-delay:630ms"/></g>
+<g transform="translate(326 1172) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.09678 100" style="animation-delay:630ms"/></g>
 <text x="352" y="1178" font-size="17.666666666666668" fill="#fff" >CoffeeScript</text>
 <text x="562" y="1178" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.10%</text>
 <path d="M312 1194h252" stroke="#262626"/>
-<g transform="translate(326 1215) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.09642 100" style="animation-delay:675ms"/></g>
+<g transform="translate(326 1215) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.09606 100" style="animation-delay:675ms"/></g>
 <text x="352" y="1221" font-size="20" fill="#fff" >LiveScript</text>
 <text x="562" y="1221" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.10%</text>
 <path d="M312 1237h252" stroke="#262626"/>
-<g transform="translate(326 1258) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.09586 100" style="animation-delay:0ms"/></g>
+<g transform="translate(326 1258) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.09550 100" style="animation-delay:0ms"/></g>
 <text x="352" y="1264" font-size="20" fill="#fff" >V</text>
 <text x="562" y="1264" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.10%</text>
 <path d="M312 1280h252" stroke="#262626"/>
-<g transform="translate(326 1301) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.09044 100" style="animation-delay:45ms"/></g>
+<g transform="translate(326 1301) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.09011 100" style="animation-delay:45ms"/></g>
 <text x="352" y="1307" font-size="20" fill="#fff" >Assembly</text>
 <text x="562" y="1307" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.09%</text>
 <path d="M312 1323h252" stroke="#262626"/>
-<g transform="translate(326 1344) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.08948 100" style="animation-delay:90ms"/></g>
+<g transform="translate(326 1344) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.08915 100" style="animation-delay:90ms"/></g>
 <text x="352" y="1350" font-size="20" fill="#fff" >NSIS</text>
 <text x="562" y="1350" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.09%</text>
 <path d="M312 1366h252" stroke="#262626"/>
-<g transform="translate(326 1387) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.08840 100" style="animation-delay:135ms"/></g>
+<g transform="translate(326 1387) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.08807 100" style="animation-delay:135ms"/></g>
 <text x="352" y="1393" font-size="20" fill="#fff" >Imba</text>
 <text x="562" y="1393" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.09%</text>
 <path d="M312 1409h252" stroke="#262626"/>
-<g transform="translate(326 1430) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.06780 100" style="animation-delay:180ms"/></g>
+<g transform="translate(326 1430) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.06755 100" style="animation-delay:180ms"/></g>
 <text x="352" y="1436" font-size="20" fill="#fff" >Batchfile</text>
 <text x="562" y="1436" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.07%</text>
 <path d="M312 1452h252" stroke="#262626"/>
-<g transform="translate(326 1473) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.03975 100" style="animation-delay:225ms"/></g>
+<g transform="translate(326 1473) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.03960 100" style="animation-delay:225ms"/></g>
 <text x="352" y="1479" font-size="20" fill="#fff" >Dockerfile</text>
 <text x="562" y="1479" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.04%</text>
 <path d="M312 1495h252" stroke="#262626"/>
-<g transform="translate(326 1516) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.02026 100" style="animation-delay:270ms"/></g>
+<g transform="translate(326 1516) rotate(-90)" fill="none" stroke-width="3.8"><circle r="12" stroke="#393939"/><circle class="arc" r="12" pathLength="100" stroke="#fff" stroke-dasharray="0.02019 100" style="animation-delay:270ms"/></g>
 <text x="352" y="1522" font-size="20" fill="#fff" >CMake</text>
 <text x="562" y="1522" font-size="17" fill="#ccc" font-family="Consolas,monospace" text-anchor="end">0.02%</text>
 </svg>
